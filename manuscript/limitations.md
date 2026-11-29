@@ -1,0 +1,7 @@
+# Limitations
+
+Chip grouping reduces shared-array leakage, but unique sample codes do not establish unique participants. The original blood study reports 19 donors assayed in both batches and 14 passing QC in both. The overlap in the present analytic subsets is unknown. Center, age, disease status and blood-cell composition may covary. The brain series lacks measured cell fractions, batch, RNA integrity and postmortem interval for adjustment. Bulk tissue correlations can therefore reflect cellular composition.
+
+The discovery processing header names lumi but does not specify a complete normalization recipe. The project QC assessment attributes quantile normalization to discovery; the original study describes robust spline normalization for its analysis. Equivalence of its analysis product and the deposited matrix remains unresolved. A platform overview also labels discovery v3; the accession GPL10558 and frozen audit identify HT-12 v4. We retain these discrepancies because they affect assay transfer.
+
+Model comparisons and subsequent design decisions reused one discovery cohort. Bootstrap intervals condition on the observed chips and predictions. The center holdouts remain internal and vary in case mix. Cohort-level calibration, clinical utility, fairness, longitudinal progression and discrimination from other dementias were not established. Probe specificity in a reference transcriptome cannot prove quantitative detection, identify a causal isoform or rule out all physical cross-hybridization.

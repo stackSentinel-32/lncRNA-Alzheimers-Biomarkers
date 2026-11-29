@@ -1,0 +1,5 @@
+route,feasibility,requirements,complexity_leakage,value
+1 direct V1,blocked,full matched input contract and scales,low implementation; high evidentiary barrier,no eligible cohort
+2 fixed five-column adapter,conditional,five unique same-sense measurements and commutable intensities; independent donors,low code complexity; high assay burden,most promising frozen-model route on GPL15988
+3 common-gene or rank model,future development,locked per-assay aggregation and measurable targets,medium; fit all transformations in grouped training folds,357 common genes; GSE63060 used for tuning loses holdout status
+4 multicohort RNA-seq,preferred new research,"validated library capture, common annotation, donor and visit keys",high; cohort-separated splits and separate final study,better provenance and assay reproducibility; gain unknown

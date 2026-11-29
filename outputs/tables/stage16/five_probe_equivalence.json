@@ -1,0 +1,62 @@
+{
+  "model_sha256": "366e111cc59b9c1f0df2a62a6da066a99ff94b1244d8fb0412784d4d4e56baa0",
+  "discovery_source": "GSE63061 Stage 10 expression, all profiles, no labels",
+  "discovery_file_sha256": "2ec128127974a73a6daae94e80e1b3c9f5a97e9edaebed5da429a47293381b0d",
+  "random_seed": 42,
+  "ordered_forest_inputs": [
+    "ILMN_1855278",
+    "ILMN_1859787",
+    "ILMN_1907042",
+    "ILMN_3200414",
+    "ILMN_3297577"
+  ],
+  "classes": [
+    0,
+    1
+  ],
+  "cases": {
+    "observed": {
+      "rows": 388,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    },
+    "random_range_float64": {
+      "rows": 512,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    },
+    "random_range_float32": {
+      "rows": 512,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    },
+    "isolated_missing": {
+      "rows": 388,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    },
+    "multiple_missing": {
+      "rows": 388,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    },
+    "range_boundaries": {
+      "rows": 3,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    },
+    "tree_boundaries": {
+      "rows": 3176,
+      "max_abs_probability_difference": 0.0,
+      "max_abs_preprocessed_difference": 0.0
+    }
+  },
+  "rejected_inputs": [
+    "reordered",
+    "missing",
+    "extra",
+    "substituted",
+    "entirely_unmeasured"
+  ],
+  "max_abs_probability_difference": 0.0
+}

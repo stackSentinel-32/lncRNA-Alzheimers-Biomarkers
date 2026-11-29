@@ -1,0 +1,15 @@
+{
+ "release": "CONDITIONAL",
+ "stage16b": "BLOCKED_NORMALIZATION",
+ "external_predictions": 0,
+ "tests": {"passed":452,"failed":0,"skipped_guard":11,"warnings":2,"seconds":75.63},
+ "isolated_dashboard_tests": {"passed":3,"seconds":5.32,"existing_environment":true},
+ "fresh_dependency_install_tested":false,
+ "visual_browser_pages_reviewed":["Overview"],
+ "apptest_views":10,
+ "baseline_files_verified":90,
+ "discovery_input_hashes_verified":3,
+ "frozen_sha256":"366e111cc59b9c1f0df2a62a6da066a99ff94b1244d8fb0412784d4d4e56baa0",
+ "permissions":"owner review required before publication",
+ "version_proposal":"v1.0.0-rc.1"
+}

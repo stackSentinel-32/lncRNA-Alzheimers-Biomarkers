@@ -1,0 +1,108 @@
+path,source_commit,source_branch,sanitization,basis
+.gitattributes,N/A,release/stage18-sanitized,generated — portable LF enforcement for release text files and explicit binary declarations,checksum portability policy
+README.md,13d2194,release/stage18-final-integration,transferred,public documentation
+app.py,13d2194,release/stage18-final-integration,transferred + minor attribution caption added,public dashboard source
+dashboard/loader.py,13d2194,release/stage18-final-integration,transferred + canonical CRLF->LF _text_sha256() helper added for portable verification,public dashboard source
+dashboard/requirements.txt,13d2194,release/stage18-final-integration,transferred,public dashboard source
+dashboard/data/cohorts.csv,13d2194,release/stage18-final-integration,transferred,aggregate counts — no individual data
+dashboard/data/curves.csv,13d2194,release/stage18-final-integration,transferred,aggregate ROC/PR curves
+dashboard/data/de.csv,13d2194,release/stage18-final-integration,transferred,aggregate DE summaries
+dashboard/data/manifest.json,13d2194,release/stage18-final-integration,regenerated — canonical LF-normalised SHA-256 updated for all 9 aggregate CSVs (including sanitized terms.csv); LF line endings; redistribution fields updated,dashboard manifest
+dashboard/data/metrics.csv,13d2194,release/stage18-final-integration,transferred,aggregate model metrics
+dashboard/data/models.csv,13d2194,release/stage18-final-integration,transferred,aggregate model comparison table
+dashboard/data/network.csv,13d2194,release/stage18-final-integration,transferred,aggregate co-expression edge summary
+dashboard/data/panel.csv,13d2194,release/stage18-final-integration,transferred,five frozen probe panel summary
+dashboard/data/ranges.csv,13d2194,release/stage18-final-integration,transferred,aggregate expression ranges
+dashboard/data/terms.csv,13d2194,release/stage18-final-integration,regenerated — 2566 KEGG rows removed; 8169 rows retained (4911 Reactome CC0 + 3258 GO CC BY 4.0); stored with LF line endings,pathway enrichment — KEGG excluded
+docs/CONTRIBUTING.md,13d2194,release/stage18-final-integration,regenerated — full attribution/license/owner-review notice,attribution and licensing
+docs/DATA_ACQUISITION.md,13d2194,release/stage18-final-integration,transferred + broken link to excluded report removed,documentation
+docs/FINAL_PROJECT_STATUS.md,13d2194,release/stage18-final-integration,transferred,public status document
+docs/INSTALLATION.md,13d2194,release/stage18-final-integration,transferred,public installation guide
+docs/PROJECT_ARCHITECTURE.md,13d2194,release/stage18-final-integration,transferred,public architecture document
+docs/PROJECT_PORTFOLIO.md,13d2194,release/stage18-final-integration,transferred,public portfolio
+docs/RELEASE_CHECKLIST.md,13d2194,release/stage18-final-integration,transferred,release documentation
+docs/RELEASE_NOTES.md,13d2194,release/stage18-final-integration,regenerated — sanitized branch context; historical-exposure and inherited broken-link notices added,release notes
+docs/REPRODUCIBILITY.md,13d2194,release/stage18-final-integration,regenerated — split public sanitized vs full local reproduction; documented excluded inputs and test skip guards,reproducibility guide
+docs/VIVA_PREPARATION.md,13d2194,release/stage18-final-integration,transferred,public academic document
+docs/dashboard_overview.png,13d2194,release/stage18-final-integration,transferred,aggregate figure — no individual data
+docs/data_privacy_audit.md,13d2194,release/stage18-final-integration,transferred,public privacy audit summary
+docs/final_report.md,13d2194,release/stage18-final-integration,transferred + KEGG sentence updated to note redistribution exclusion,manuscript (identical to manuscript/manuscript.md)
+docs/presentation_outline.md,13d2194,release/stage18-final-integration,transferred,public document
+docs/research_presentation.md,13d2194,release/stage18-final-integration,transferred,public speaker notes
+docs/stage16_biological_evidence_review.md,13d2194,release/stage18-final-integration,transferred + broken links to excluded tables replaced with archive notice,public review document
+docs/stage16_biomarker_interpretation.md,13d2194,release/stage18-final-integration,transferred,public biomarker interpretation
+docs/stage16_blinding_incident_review.md,13d2194,release/stage18-final-integration,transferred,public blinding review (no individual data)
+docs/stage16_compatibility_report.md,13d2194,release/stage18-final-integration,transferred + broken link to excluded probe table replaced,public report
+docs/stage16_dataset_research.md,13d2194,release/stage18-final-integration,transferred,public research document
+docs/stage16_donor_independence_report.md,13d2194,release/stage18-final-integration,transferred,public report — aggregate donor independence analysis
+docs/stage16_external_validation_status.md,13d2194,release/stage18-final-integration,transferred,public status document
+docs/stage16_normalization_audit.md,13d2194,release/stage18-final-integration,transferred,public audit document
+docs/stage16_validation_protocol.md,13d2194,release/stage18-final-integration,transferred + absolute Windows path replaced with portable example,public protocol
+docs/stage18_final_integration_report.md,13d2194,release/stage18-final-integration,transferred + last paragraph updated to sanitized branch context,public integration report
+manuscript/abstract.md,13d2194,release/stage18-final-integration,transferred,public manuscript component
+manuscript/evidence_traceability.csv,13d2194,release/stage18-final-integration,transferred + canonical LF-normalised SHA-256 reconciled across text entries (preserving binary hashes); excluded selected_probe_compatibility.csv skipped via EXCLUDED_FROM_PUBLIC,traceability record
+manuscript/figure_legends.md,13d2194,release/stage18-final-integration,transferred + Figure 5 legend updated to describe GO/Reactome only with KEGG-omission note,manuscript component
+manuscript/limitations.md,13d2194,release/stage18-final-integration,transferred,public manuscript component
+manuscript/manuscript.md,13d2194,release/stage18-final-integration,transferred + KEGG results sentence updated to note redistribution exclusion,primary manuscript
+manuscript/references.bib,13d2194,release/stage18-final-integration,transferred,bibliography
+manuscript/reporting_checklist.md,13d2194,release/stage18-final-integration,transferred,public checklist
+manuscript/reproducibility_guide.md,13d2194,release/stage18-final-integration,transferred + experimental commit reference removed; excluded branches documented,reproducibility guide
+manuscript/supplementary_methods.md,13d2194,release/stage18-final-integration,transferred + individual GEO sample ID redacted to 'a single primary sample',supplementary methods
+manuscript/figures/01_workflow.pdf,13d2194,release/stage18-final-integration,transferred,aggregate figure
+manuscript/figures/02_cohorts.pdf,13d2194,release/stage18-final-integration,transferred,aggregate cohort figure
+manuscript/figures/03_candidate_vs_validated.png,13d2194,release/stage18-final-integration,transferred,aggregate figure
+manuscript/figures/04_GSE63061_volcano.png,13d2194,release/stage18-final-integration,transferred,aggregate DE figure
+manuscript/figures/05_pathway_enrichment.png,13d2194,release/stage18-final-integration,regenerated — KEGG bars removed; 8 lncRNA×pathway bars using GO/Reactome only,pathway figure — KEGG excluded
+manuscript/figures/06_roc_lncrna_only.png,13d2194,release/stage18-final-integration,transferred,aggregate ROC figure
+manuscript/figures/07_optimization.pdf,13d2194,release/stage18-final-integration,transferred,aggregate optimization figure
+manuscript/figures/08a_shap_global.png,13d2194,release/stage18-final-integration,transferred,aggregate SHAP summary (global — no individual waterfall)
+manuscript/figures/08b_heldout_permutation.png,13d2194,release/stage18-final-integration,transferred,aggregate permutation figure
+manuscript/figures/09_feature_stability.png,13d2194,release/stage18-final-integration,transferred,aggregate stability figure
+manuscript/figures/10_transfer.pdf,13d2194,release/stage18-final-integration,transferred,aggregate transfer figure
+manuscript/tables/biomarker_evidence_summary.csv,13d2194,release/stage18-final-integration,transferred,aggregate biomarker table
+manuscript/tables/nested_cv_summary.csv,13d2194,release/stage18-final-integration,transferred + CRLF synced to canonical outputs/tables/stage15/nested_cv_summary.csv,aggregate CV summary
+manuscript/verify.py,13d2194,release/stage18-final-integration,transferred + canonical CRLF->LF digest() for text artifacts + raw bytes preserved for Stage 1-15 baseline and V1 .joblib + EXCLUDED_FROM_PUBLIC skip,manuscript verifier
+outputs/figures/stage16/explainability/biological_evidence.png,13d2194,release/stage18-final-integration,transferred,aggregate figure
+outputs/figures/stage16/explainability/feature_stability.png,13d2194,release/stage18-final-integration,transferred,aggregate feature stability figure
+outputs/figures/stage16/explainability/heldout_permutation.png,13d2194,release/stage18-final-integration,transferred,aggregate permutation figure
+outputs/figures/stage16/explainability/probe_correlation.png,13d2194,release/stage18-final-integration,transferred,aggregate probe correlation figure
+outputs/figures/stage16/explainability/shap_global.png,13d2194,release/stage18-final-integration,transferred,aggregate SHAP global figure
+outputs/figures/stage16/explainability/shap_interactions.png,13d2194,release/stage18-final-integration,transferred,aggregate SHAP interaction figure
+outputs/figures/stage16/explainability/technical_confounding.png,13d2194,release/stage18-final-integration,transferred,aggregate technical confounding figure
+outputs/tables/stage16/artifact_hashes_verification.json,13d2194,release/stage18-final-integration,transferred,aggregate verification manifest
+outputs/tables/stage16/biomarker_evidence_summary.csv,13d2194,release/stage18-final-integration,transferred,aggregate biomarker evidence
+outputs/tables/stage16/biomarker_literature_evidence.csv,13d2194,release/stage18-final-integration,transferred,aggregate literature evidence
+outputs/tables/stage16/cross_tissue_evidence.csv,13d2194,release/stage18-final-integration,transferred,aggregate cross-tissue summary
+outputs/tables/stage16/data_requirements.csv,13d2194,release/stage18-final-integration,transferred,aggregate data requirements
+outputs/tables/stage16/dataset_candidates.csv,13d2194,release/stage18-final-integration,transferred,aggregate dataset candidate summary
+outputs/tables/stage16/donor_overlap_audit.csv,13d2194,release/stage18-final-integration,transferred,aggregate donor audit
+outputs/tables/stage16/five_probe_equivalence.json,13d2194,release/stage18-final-integration,transferred,five-probe equivalence verification
+outputs/tables/stage16/frozen_model_audit.json,13d2194,release/stage18-final-integration,transferred,frozen model audit
+outputs/tables/stage16/frozen_model_feature_importance.csv,13d2194,release/stage18-final-integration,transferred,aggregate feature importance
+outputs/tables/stage16/heldout_permutation_importance.csv,13d2194,release/stage18-final-integration,transferred,aggregate permutation importance
+outputs/tables/stage16/normalization_compatibility.json,13d2194,release/stage18-final-integration,transferred,aggregate normalization report
+outputs/tables/stage16/prediction_relationships.csv,13d2194,release/stage18-final-integration,transferred,aggregate prediction relationship summary (no individual GSM-linked predictions)
+outputs/tables/stage16/probe_selection_stability.csv,13d2194,release/stage18-final-integration,transferred,aggregate probe stability — also serves as fallback for stage16_explainability.py stability()
+outputs/tables/stage16/regional_gencode_v44_snapshot.csv,13d2194,release/stage18-final-integration,transferred,aggregate GENCODE snapshot
+outputs/tables/stage16/shap_feature_importance.csv,13d2194,release/stage18-final-integration,transferred,aggregate SHAP feature importance
+outputs/tables/stage16/strategy_comparison.csv,13d2194,release/stage18-final-integration,transferred,aggregate strategy comparison
+outputs/tables/stage16/technical_confounding_analysis.csv,13d2194,release/stage18-final-integration,transferred,aggregate technical confounding
+outputs/tables/stage16/validation_readiness.json,13d2194,release/stage18-final-integration,transferred,aggregate readiness assessment
+release/local_link_audit.json,13d2194,release/stage18-final-integration,transferred,audit output
+release/manifest.csv,13d2194,release/stage18-final-integration,regenerated — bytes and canonical SHA-256 reconciled for sanitized release outputs (binary hashes preserved),release manifest
+release/readiness.json,13d2194,release/stage18-final-integration,transferred,release readiness report
+release/research_manuscript.docx,13d2194,release/stage18-final-integration,transferred; metadata audited — no author name or GSM IDs found,manuscript export
+release/research_manuscript.pdf,13d2194,release/stage18-final-integration,transferred; metadata audited — no Author/PIYUSH/GSM/Windows path fields,manuscript PDF export
+release/research_presentation.pptx,13d2194,release/stage18-final-integration,regenerated — ppt/media/image3.png replaced with sanitized pathway figure; slide text audited,presentation export
+release/sanitized_allowlist.csv,N/A,release/stage18-sanitized,generated — this file,machine-readable publication allowlist
+scripts/build_stage18_aggregates.py,13d2194,release/stage18-final-integration,transferred + KEGG loop removed + shared _text_sha256() and LF output for portable manifest generation,aggregate build script
+scripts/stage16_biomarker_evidence.py,13d2194,release/stage18-final-integration,transferred,analysis script
+scripts/stage16_compatibility.py,13d2194,release/stage18-final-integration,transferred,analysis script
+scripts/stage16_equivalence.py,13d2194,release/stage18-final-integration,transferred,analysis script
+scripts/stage16_explainability.py,13d2194,release/stage18-final-integration,transferred + _commit_exists() guard added; historical() raises FileNotFoundError when local commits absent; stability() falls back to precomputed CSV,analysis script — experimental-commit dependency guarded
+scripts/stage16_guarded_tests.py,13d2194,release/stage18-final-integration,transferred,guarded test runner
+scripts/stage18_verify.py,13d2194,release/stage18-final-integration,regenerated — EXCLUDED_PUBLIC_PATHS guard; KEGG exclusion assertion; strict new-doc links + inherited broken-link reporting; raw-input notice,verification script
+tests/test_checksum_portability.py,N/A,release/stage18-sanitized,generated — regression tests for canonical CRLF->LF text SHA-256 and exact binary model hash,checksum portability tests
+tests/test_dashboard.py,13d2194,release/stage18-final-integration,transferred,dashboard tests
+tests/test_stage16_compatibility.py,13d2194,release/stage18-final-integration,transferred + split pure unit test and added explicit skipif prerequisite guards preserving all scientific assertions,compatibility tests
+tests/test_stage16_explainability.py,13d2194,release/stage18-final-integration,transferred + added explicit skipif prerequisite guards on discovery integration tests preserving all scientific assertions,explainability tests
