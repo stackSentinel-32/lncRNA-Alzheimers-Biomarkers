@@ -1,0 +1,5 @@
+first,second,independence,evidence
+GSE63061,GSE63060,CONFIRMED_OVERLAP,19 shared in original batches; 14 passed both QC; intersection of current binary subsets unknown
+GSE63061,GSE140829,NOT_ESTABLISHED,No steward-certified crosswalk
+AddNeuroMed,ANMerge GeneTitan,POSSIBLE_OVERLAP,Reprofiled legacy biobank; exact paired donors unavailable
+GSE63061,other candidates,NOT_ESTABLISHED,Different investigators or accessions insufficient; require site and biobank linkage

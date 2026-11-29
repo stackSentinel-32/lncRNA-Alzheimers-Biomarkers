@@ -1,0 +1,33 @@
+{
+  "overall": "BLOCKED_NORMALIZATION",
+  "stage16b_authorized": false,
+  "external_predictions": 0,
+  "cohorts": {
+    "GSE63061": "INCOMPATIBLE",
+    "GSE63060": "INCOMPATIBLE",
+    "GSE140829": "BLOCKED_NORMALIZATION",
+    "E-MTAB-15140": "INCOMPATIBLE",
+    "PRJNA1043721": "INCOMPATIBLE",
+    "HRA000942": "INCOMPATIBLE",
+    "A4/LEARN": "INCOMPATIBLE",
+    "GSE97760": "INCOMPATIBLE",
+    "GSE4226": "INCOMPATIBLE",
+    "Knight-ADRC MAP/PD MARS": "INCOMPATIBLE",
+    "E-GEOD-18309": "INCOMPATIBLE",
+    "GSE125583": "INCOMPATIBLE"
+  },
+  "blinding_incident": "Unsolicited public index snippet exposed one individual label. Excluded from all computations. Independent steward review required.",
+  "stage": "16A.1",
+  "external_performance_metrics": 0,
+  "gates": {
+    "probe_identity": "PASS",
+    "expression_measurement_compatibility": "UNRESOLVED",
+    "normalization_compatibility": "UNRESOLVED",
+    "assay_quality": "UNRESOLVED",
+    "five_probe_inference_equivalence": "PASS",
+    "donor_independence": "UNRESOLVED",
+    "blinding_incident_review": "UNRESOLVED",
+    "locked_validation_protocol": "UNRESOLVED",
+    "explicit_owner_authorization": "NOT_AUTHORIZED"
+  }
+}

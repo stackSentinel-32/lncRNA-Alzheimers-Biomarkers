@@ -1,0 +1,2 @@
+evaluation_source,auc,pr_auc,average_precision,auc_ci_lo,auc_ci_hi,sensitivity,specificity,precision,recall,f1,balanced_accuracy,brier_score,threshold_used,threshold_method,TN,FP,FN,TP,n_ad,n_control,class_imbalance_ratio
+cv_oof,0.7017072908837109,0.6967247556497289,0.698760519678666,0.6390873467030401,0.7601301370278923,0.6258992805755396,0.6417910447761194,0.6444444444444445,0.6258992805755396,0.635036496350365,0.6338451626758295,0.21652568895564128,0.5,fixed_0.5,86,48,52,87,139,134,1.0373

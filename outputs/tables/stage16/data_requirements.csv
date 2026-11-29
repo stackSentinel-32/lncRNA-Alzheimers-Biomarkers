@@ -1,0 +1,14 @@
+requirement,available_outcome_free_evidence,custodian_deliverable,acceptance_evidence
+sample_inventory,Stage 08 aggregate records and numeric matrix writer,Opaque assay and specimen IDs with probe-level matrix checksum and codebook,Unique keys map columns to specimens without free text
+probe_identity,Stage 10 measured nuID mapping and five exact sequences,Versioned manifest linking original probe IDs and 50-mers to matrix columns,Five unique exact sequences in frozen order
+expression,Processed numeric Parquet products inventoried by filename,Outcome-stripped probe-level matrix with units precision origins and missing-value codes,Provenance checked against original deposit
+detection,Aggregate missingness only,Per-assay detection p-values with negative controls thresholds and censoring definitions,Prespecified per-probe detection policy and coverage by batch
+bead_quality,No bead-level metrics verified,Bead counts replicate variation scan flags control summaries and failed runs,Traceable probe and chip quality evidence for all five assays
+technical_batches,19 target batches in Stage 09 aggregate,Opaque batch chip run and reagent identifiers aligned to aliquots,Complete linkage and repeat flags with no titles or diagnoses
+processing,lumi reported with incomplete recipe,Both cohorts' processing scripts package versions parameter files raw signal representation and normalization references,Reproduce discovery processed values with versioned lineage
+calibration,No shared blinded reference demonstrated,Paired bridge specimens or traceable standards across runs and discovery split ranges,Predefined bias precision and split-agreement limits satisfied for every probe
+donor_independence,Group-level recruitment provenance only,Linked pseudonyms or steward-certified cross-series deduplication including indeterminate links,Signed intersection and coverage report for actual analysis participants
+visits_and_sites,Site and batch summaries only,Recruitment periods site dictionary biobank sources donor visit aliquot and repeat flags,Auditable unique baseline record per eligible donor
+incident_review,Prior analyst disclosure,Independent signed adjudication with record of any prospective remedy,Reviewer disposition filed before evaluation
+protocol_lock,Prospective draft,Sign and hash final cohort eligibility bridge QC missingness and analysis specification,Locked after technical and governance review
+authorization,No Stage 16B authorization,Explicit owner decision naming cohort model hash and protocol hash,Recorded after all scientific gates clear

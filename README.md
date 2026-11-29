@@ -1,4 +1,4 @@
-﻿# lncSignal-AD
+# lncSignal-AD
 
 An exploratory study of long non-coding RNAs (lncRNAs) in Alzheimer’s disease. We ask whether blood lncRNA measurements differ between people with Alzheimer’s disease and healthy controls, whether those differences recur in a second blood cohort, and which expression patterns appear in postmortem brain tissue.
 
@@ -7,6 +7,20 @@ An exploratory study of long non-coding RNAs (lncRNAs) in Alzheimer’s disease.
 - **Blood.** Three discovery probes met the 5% false discovery rate threshold. Two lacked an equivalent probe in the replication cohort. The third, measuring MIR29B2CHG, showed higher expression in both cohorts but missed the prespecified replication threshold (directional FDR 0.109). The study has yet to establish a replicated blood biomarker. [Differential expression report](docs/stage11_differential_expression_report.md)
 - **Brain.** In fusiform gyrus, 1,067 of 2,157 valid lncRNA gene tests met the 5% FDR threshold after adjustment for age and sex. These results describe postmortem tissue. [Brain and blood comparisons](outputs/tables/stage11/brain_blood_comparison.csv)
 - **Co-expression.** In the same brain samples, ZFAS1 expression tracked ribosomal protein genes, including RPL34 (adjusted correlation 0.921). Its strongly co-expressed partners were enriched for cytoplasmic translation. Cell-type composition could contribute to these patterns. [Co-expression report](docs/stage12_coexpression_report.md) · [Coding-gene partners](outputs/tables/stage12/edge_summary.csv)
+
+## Internal prediction and transfer
+
+The chip-separated selection procedure achieved ROC-AUC **0.7017** (interval 0.6391–0.7601) and **63.37% accuracy** at threshold 0.5. It correctly classified 87/139 AD samples and 86/134 controls. The full-discovery frozen forest retained five probes. MIR29B2CHG contributed most on discovery. Independent validation is blocked by assay normalization, quality, linkage and blinding review. [Manuscript](manuscript/manuscript.md) · [Architecture](docs/PROJECT_ARCHITECTURE.md) · [Compatibility](docs/stage16_external_validation_status.md)
+
+## Explore the results
+
+Run the following in the project root after installing the [dashboard dependencies](docs/INSTALLATION.md):
+
+~~~powershell
+.\.venv\Scripts\python.exe -m streamlit run app.py
+~~~
+
+Use the sidebar to inspect cohort coverage, DE, pathways (Reactome CC0 and GO CC BY 4.0; KEGG terms omitted from public redistribution), held-out performance and candidate-level explanations. Read [CONTRIBUTING.md](docs/CONTRIBUTING.md), [RELEASE_NOTES.md](docs/RELEASE_NOTES.md), and the [privacy audit](docs/data_privacy_audit.md) before redistributing repository history; pre-existing `main` history (`852af26`) remains subject to separate steward review.
 
 ## Data and methods
 
@@ -38,7 +52,9 @@ The quick test checks validation logic and dataset configuration using the clone
 3. After generating the local inputs and outputs, run the full checks:
 
 ```powershell
-.\.venv\Scripts\python.exe -m pytest -v
+$env:LNCSIGNAL_INPUT_ROOT = (Get-Location).Path
+$env:STAGE13_VERIFY_ROOT = (Get-Location).Path
+.\.venv\Scripts\python.exe -m scripts.stage16_guarded_tests
 .\.venv\Scripts\python.exe -m compileall scripts tests -q
 .\.venv\Scripts\python.exe -m pip check
 ```

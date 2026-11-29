@@ -1,0 +1,35 @@
+{
+  "comparison": [
+    "GSE63061 GPL10558",
+    "GSE140829 GPL15988"
+  ],
+  "status": "UNRESOLVED",
+  "assay": "Whole blood Illumina HumanHT-12 v4; ILMN to nuID sequence crosswalk",
+  "exact_selected_probe_sequences": 5,
+  "selected_panel_size": 5,
+  "raw_representation": "Processed float32 probe intensities in both. Raw formats and upstream units not verified.",
+  "background_correction": "Unverified in both deposits",
+  "bead_aggregation": "Unverified in both deposits",
+  "log_transform": "lumi VST reported. Exact base and offset not established from the deposited processing records.",
+  "between_array_normalization": {
+    "GSE63061": "Stage 09 reports quantile; discovery header specifies lumi only; publication describes RSN in its analysis.",
+    "GSE140829": "Stage 09 reports robust spline. Version and reference not verified."
+  },
+  "batch_correction": "Published discovery analysis includes technical adjustment; actual deposited correction unknown for both",
+  "expression_units": "Normalized fluorescence intensity on study-specific scales; no common calibrated unit established",
+  "missingness": "No missing readings in either Stage 09 input summary. Upstream censoring/replacement unresolved.",
+  "detection": "Per-probe thresholds and detection p-values for these files unavailable in approved inventory",
+  "gene_level_collapsing": "Stage 10 input matrices retain individual probe identities",
+  "numerical_measurement_equivalence": "UNRESOLVED",
+  "calibration_bridge_available": false,
+  "applied_external_transformation": false,
+  "evidence": [
+    "data/raw/GSE63061_series_matrix.txt.gz: discovery processing fields",
+    "config/datasets.yaml",
+    "outputs/tables/stage09/normalization_assessment.csv",
+    "outputs/tables/stage09/feature_qc_summary.csv",
+    "outputs/tables/stage09/batch_effect_assessment.csv",
+    "outputs/tables/stage16/selected_probe_compatibility.csv",
+    "docs/stage16_normalization_audit.md"
+  ]
+}

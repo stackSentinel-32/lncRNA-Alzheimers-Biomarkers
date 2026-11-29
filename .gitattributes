@@ -1,0 +1,24 @@
+# Release text files — enforce LF line endings in the repository.
+# This prevents CRLF/LF checksum inconsistencies across OS checkouts.
+*.md        text eol=lf
+*.csv       text eol=lf
+*.json      text eol=lf
+*.py        text eol=lf
+*.bib       text eol=lf
+*.txt       text eol=lf
+*.yml       text eol=lf
+*.yaml      text eol=lf
+*.rst       text eol=lf
+
+# Binary artifacts — never text-process; exact bytes preserved.
+*.joblib    binary
+*.parquet   binary
+*.png       binary
+*.pdf       binary
+*.pptx      binary
+*.docx      binary
+*.gz        binary
+*.tsv       binary
+*.pkl       binary
+*.h5        binary
+*.hdf5      binary

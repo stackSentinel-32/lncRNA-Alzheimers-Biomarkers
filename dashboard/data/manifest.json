@@ -1,0 +1,195 @@
+{
+  "cohorts": {
+    "file": "cohorts.csv",
+    "columns": [
+      "dataset_id",
+      "assay_type",
+      "n_samples",
+      "total_features",
+      "features_with_missing",
+      "max_missing_pct",
+      "constant_features",
+      "near_zero_variance_features",
+      "mean_feature_variance",
+      "median_feature_variance",
+      "q25_feature_variance",
+      "q75_feature_variance",
+      "mean_expression",
+      "median_expression",
+      "always_zero_features",
+      "expressed_in_lt_5pct_samples"
+    ],
+    "sha256": "b9faf0254b5e59fc45c77ba42137964b970e5f44b3f5a398660df484c3740072",
+    "source": "outputs/tables/stage09/feature_qc_summary.csv",
+    "redistribution": "owner review required"
+  },
+  "panel": {
+    "file": "panel.csv",
+    "columns": [
+      "probe",
+      "stable_id",
+      "symbol",
+      "effect_blood",
+      "fdr_blood",
+      "effect_r",
+      "fdr_r",
+      "effect_brain",
+      "fdr_brain",
+      "replication",
+      "brain_mapping",
+      "GO_Reactome_KEGG",
+      "importance",
+      "rank",
+      "tree_sd",
+      "mean_abs_shap",
+      "shap_expression_rho",
+      "pdp_high_minus_low",
+      "max_abs_other_rho",
+      "unrestricted_auc_drop_mean",
+      "unrestricted_auc_drop_std",
+      "unrestricted_auc_drop_min",
+      "within_chip_auc_drop_mean",
+      "within_chip_auc_drop_std",
+      "within_chip_auc_drop_min",
+      "selected_of_10",
+      "selected_of_4_centers",
+      "SHAP_technical_q_lt_05",
+      "expression_technical_q_lt_05",
+      "external_sequence_exact",
+      "external_status",
+      "literature_support"
+    ],
+    "sha256": "7d14fd941e49ed5a581926359329b5920e36eca438d38098a264d4b323451f8e",
+    "source": "manuscript/tables/biomarker_evidence_summary.csv",
+    "redistribution": "owner review required"
+  },
+  "models": {
+    "file": "models.csv",
+    "columns": [
+      "feature_set",
+      "model",
+      "evaluation_source",
+      "auc",
+      "pr_auc",
+      "average_precision",
+      "auc_ci_lo",
+      "auc_ci_hi",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "recall",
+      "f1",
+      "balanced_accuracy",
+      "brier_score",
+      "threshold_used",
+      "threshold_method",
+      "TN",
+      "FP",
+      "FN",
+      "TP",
+      "n_ad",
+      "n_control",
+      "class_imbalance_ratio"
+    ],
+    "sha256": "66425dc2766c72f51c371e0f5934ec9630abfba915c9b61abc03581b98a9568f",
+    "source": "manuscript/tables/nested_cv_summary.csv",
+    "redistribution": "owner review required"
+  },
+  "network": {
+    "file": "network.csv",
+    "columns": [
+      "lnc_entrez",
+      "lnc_symbol",
+      "coding_entrez",
+      "coding_symbol",
+      "direction",
+      "primary_r",
+      "primary_q",
+      "sensitivity_r",
+      "sensitivity_q"
+    ],
+    "sha256": "015a207f25ced8bc765f3887243c4f32aa0082490b06efa1efc8aa0daa6d782c",
+    "source": "outputs/tables/biology/network_edges_biology.csv",
+    "redistribution": "owner review required"
+  },
+  "de": {
+    "file": "de.csv",
+    "columns": [
+      "feature_id",
+      "symbol",
+      "effect",
+      "fdr",
+      "dataset"
+    ],
+    "sha256": "6927492248b98d748128ec8c2531d3d05bfc2165b3c759da812525ccd032a3e4",
+    "source": "outputs/tables/stage11/*_differential_expression.csv; valid q < .05",
+    "redistribution": "owner review required"
+  },
+  "terms": {
+    "file": "terms.csv",
+    "columns": [
+      "lnc_entrez",
+      "direction",
+      "term",
+      "q",
+      "fold_enrichment",
+      "database"
+    ],
+    "sha256": "94e8b752ea0a47814041464b9ff2201ed534e64e6d01357ac28276acb51fa8af",
+    "source": "stage12 GO_BP_significant (CC BY 4.0) and biology reactome_significant (CC0); KEGG omitted",
+    "redistribution": "Reactome CC0; GO CC BY 4.0 with attribution; KEGG omitted"
+  },
+  "curves": {
+    "file": "curves.csv",
+    "columns": [
+      "x",
+      "y",
+      "curve"
+    ],
+    "sha256": "600af2edefd13740fb64e975aad1de17405268e37fecf027612c0c359048e1d7",
+    "source": "stage15/oof_selection_procedure.csv; aggregate coordinates",
+    "redistribution": "owner review required"
+  },
+  "metrics": {
+    "file": "metrics.csv",
+    "columns": [
+      "evaluation_source",
+      "auc",
+      "pr_auc",
+      "average_precision",
+      "auc_ci_lo",
+      "auc_ci_hi",
+      "sensitivity",
+      "specificity",
+      "precision",
+      "recall",
+      "f1",
+      "balanced_accuracy",
+      "brier_score",
+      "threshold_used",
+      "threshold_method",
+      "TN",
+      "FP",
+      "FN",
+      "TP",
+      "n_ad",
+      "n_control",
+      "class_imbalance_ratio"
+    ],
+    "sha256": "36e01f2f6f162c9d50453366396b16b22ea0f85380619bebd0de638c836c399c",
+    "source": "outputs/tables/stage15/selection_procedure.json",
+    "redistribution": "owner review required"
+  },
+  "ranges": {
+    "file": "ranges.csv",
+    "columns": [
+      "probe",
+      "min",
+      "median",
+      "max"
+    ],
+    "sha256": "2a39bdd2313afcc4b331ac9bb30933d261932b892d48e7cf092ba7b043261ae3",
+    "source": "GSE63061 discovery expression; aggregate input ranges",
+    "redistribution": "owner review required"
+  }
+}
