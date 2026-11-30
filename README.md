@@ -65,4 +65,4 @@ Create a branch for one change, add or update tests for the behavior you changed
 
 Keep raw downloads, sample-level working files, virtual environments and large generated matrices local. The repository shares source code, configuration, tests, reports, figures and compact research results. Some report links point to artifacts generated during a full local run, including the 1.74 GB pairwise correlation table. Follow the [research conventions](AGENTS.md) when working with annotations, cohort labels or the external holdout.
 
-Computational Genomics and Proteomics (OE3E40).
+Computational Genomics and Proteomics.
